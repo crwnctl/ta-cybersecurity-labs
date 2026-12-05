@@ -1,8 +1,8 @@
 # 🛡️ Cybersecurity TA Portfolio – Nathan Serre
 
 ## 👨‍🏫 About
-Cybersecurity Teaching Assistant at Sterling Info Technologies  
-Focused on hands-on lab development, red/blue team simulation, and applied security education.
+Former Cybersecurity Teaching Assistant at Sterling Info Technologies (no longer a current role)  
+This work focused on hands-on lab development, red/blue team simulation, and applied security education.
 
 ## 🧪 Labs
 - Layered Defense SIEM Simulation (Fail2Ban + SSH brute force)
